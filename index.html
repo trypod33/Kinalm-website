@@ -354,6 +354,35 @@
       border-color: rgba(255,255,255,.26);
     }
 
+
+    .shots {
+      display: flex;
+      gap: 18px;
+      overflow-x: auto;
+      padding: 8px 4px 20px;
+      scroll-snap-type: x mandatory;
+    }
+    .shot {
+      flex: 0 0 230px;
+      scroll-snap-align: start;
+      margin: 0;
+    }
+    .shot img {
+      width: 100%;
+      display: block;
+      border-radius: 26px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      background: #10151a;
+    }
+    .shot figcaption {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 10px;
+      text-align: center;
+    }
+    @media (min-width: 860px) { .shot { flex: 0 0 250px; } }
+
     footer {
       padding: 0 0 56px;
       color: var(--muted);
@@ -470,6 +499,70 @@
             <h3>Share what matters</h3>
             <p>Use the weekly summary to pull together medication adherence, behaviors, health readings, nutrition, and this week's appointments when you need a clearer picture.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <h2>See Kinalm in action</h2>
+          </div>
+          <div class="section-copy">
+            <p>Real screens from Kinalm v2.9.1, from the morning dashboard to health readings, nutrition, habits and the tools behind them. Tap any screenshot to see it full size.</p>
+          </div>
+        </div>
+
+        <div class="shots">
+          <figure class="shot">
+            <a href="screenshots/dashboard.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/dashboard.jpg" alt="Kinalm dashboard showing today's habits, medications, tasks, mood, water intake, blood pressure and blood sugar tiles" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Dashboard: the whole household's day at a glance</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="screenshots/habits.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/habits.jpg" alt="Kinalm habits screen showing a weekly calendar, habit streaks and today's habit list" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Habits with streaks and a week calendar</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="screenshots/health.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/health.jpg" alt="Kinalm health screen with a grid of readings: weight, blood pressure, heart rate, blood sugar, sleep, steps, water, calories" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Health readings collected in one grid</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="screenshots/nutrition.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/nutrition.jpg" alt="Kinalm nutrition screen with calorie tracking, cholesterol, sodium, carbs and protein tiles and an Add New Food panel" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Nutrition logging with scan and quick add</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="screenshots/drawer.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/drawer.jpg" alt="Kinalm navigation drawer listing Home, Habits, Health, Nutrition, Meds, Tasks, Calendar and Mood Journal" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Every part of the app one tap away</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="screenshots/sidebar2.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/sidebar2.jpg" alt="Kinalm menu listing Behavior Log, Weekly Summary, Caregiver Notes, Growth and Milestones, Providers, Backup and Restore" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Providers, backups, weekly reports and more</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="screenshots/pin.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="screenshots/pin.jpg" alt="Kinalm PIN unlock screen with a number pad and floral background" width="720" height="1560" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Optional app lock with a PIN</figcaption>
+          </figure>
         </div>
       </div>
     </section>
